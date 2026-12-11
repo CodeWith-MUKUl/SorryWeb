@@ -339,7 +339,7 @@ const toggleSound = () => {
               </div>
               <span className="eyebrow">a message from me to you</span>
               <h2 id="modal-title">Dear {GIRLFRIEND_NAME},</h2>
-              <p clas>{APOLOGY_NOTE}</p>
+              <p>{APOLOGY_NOTE}</p>
               <p className="modal-extra">You matter to me. Your feelings matter to me. And I am sorry. 💗</p>
               <div className="modal-signature">With all my love,<br /><strong>{YOUR_NAME}</strong></div>
               <button className="primary-button modal-done" onClick={() => setLetterOpen(false)}>sending you a hug 💗</button>
