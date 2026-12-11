@@ -8,10 +8,10 @@ import {
 import HeartNote from "./HeartNote";
 
 
-const GIRLFRIEND_NAME = "My Love"; // Change this to her name / nickname
+const GIRLFRIEND_NAME = "My Love Navya💗"; // Change this to her name / nickname
 const YOUR_NAME = "Your Mukul (Mukku)🥺"; // Change this to your name
 const APOLOGY_NOTE =
-  " I’m really sorry for what I said in that voice note earlier. Saying \" you can go away if you're bored \" was careless and immature, and I completely understand why it hurt you. The truth is, I don't want you to go anywhere—I value you and our time together way too much to ever make you feel unwanted or easily replaceable. I shouldn't have let my own overthinking make you feel pushed away.  I’m really, really sorry. Main actually tumhe console karna chahta tha aur comfort dena chahta tha, par mere words bilkul ulte pad gaye. Tumhe hurt karne ka mera koi intention nahi tha tum mere liye bohot special ho aur main kabhi nahi chahunga ki tum mujhse door jao .I know I may have hurt you, and I am truly sorry. I never want you to feel unimportant or unheard. You deserve patience, honesty, and love — not excuses. I cannot undo the moment, but I can learn from it and show you through my actions how much you mean to me. Please forgive me, and whenever you're ready to talk, I’m right here.";
+  " I’m really sorry for what I said in that voice note earlier. Saying \"you can go away if you're bored\" was careless and immature, and I completely understand why it hurt you. The truth is, I don't want you to go anywhere—I value you and our time together way too much to ever make you feel unwanted or easily replaceable. I shouldn't have let my own overthinking make you feel pushed away.  I’m really, really sorry. Main actually tumhe console karna chahta tha aur comfort dena chahta tha, par mere words bilkul ulte pad gaye. Tumhe hurt karne ka mera koi intention nahi tha tum mere liye bohot special ho aur main kabhi nahi chahunga ki tum mujhse door jao .I know I may have hurt you, and I am truly sorry. I never want you to feel unimportant or unheard. You deserve patience, honesty, and love — not excuses. I cannot undo the moment, but I can learn from it and show you through my actions how much you mean to me. Please forgive me, and whenever you're ready to talk, I’m right here.";
 const LOVE_REASONS = [
   ["Your smile", "It has a way of making even an ordinary day feel special. 🌷"],
   ["Your heart", "The kindness you carry is one of my favourite things about you. 🥹"],
